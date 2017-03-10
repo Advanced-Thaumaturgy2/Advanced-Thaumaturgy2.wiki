@@ -2,4 +2,4 @@
 ### https://advanced-thaumaturgy2.github.io/AT2Website/
 
 ### For our Discord please go to:
-### discord.gg/jyXvNNb
+### https://discord.gg/jyXvNNb
